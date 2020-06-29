@@ -17,3 +17,5 @@
 | svg animaties
 
 | svg's responsive maken
+
+## Communicatie
