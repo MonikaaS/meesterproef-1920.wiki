@@ -18,4 +18,4 @@
 
 | svg's responsive maken
 
-## Communicatie
+# Reflectie
