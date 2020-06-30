@@ -6,6 +6,7 @@ Hierbij kun je mijn reflectie op eigen niveau lezen:
 - [4. Web Design](#4-web-design)  
 - [5. Progressive web apps](#5-progressive-web-apps)  
 - [6. Real time web](#6-real-time-web)  
+- [7. Eind conclusie](#7-eind-conclusie)  
 
 
 ## 1. Web app from scratch
@@ -188,3 +189,12 @@ Voor onze app hebben wij de critical render path geoptimaliseerd door:
 
 ## 6. Real time web
 Van dit vak heb ik niks toegepast. Onze opdrachtgever wilde dat wij alleen de focus gingen leggen op de UX en de css van de app. Hij gaf aan dat hij daar veel meer aan had, dan dat wij aan technische functionaliteiten gingen werken.
+
+## 7. Eind conclusie
+Achteraf gezien had ik heel graag nog een hoop willen doen. We hebben met zijn vijfen enorm veel gebouwd en onze opdrachtgever is er ook oprecht blij mee, dat we zo veel voor elkaar hebben gekregen. 
+
+Ik merkte dat bepaalde onderwerpen, zoals accesibility en progressive enhancement voor een opdrachtgever snel als bijzaak gezien wordt. Omdat onze opdrachtgever zo pushde dat alle pagina's van zijn applicatie af moesten komen, vond ik het erg lastig om er dan over te beginnen. 
+
+Zo zie je maar dat wat wij tijdens minor geleerd hebben, lang niet altijd de standaard is. In het vervolg zal ik het beter moet plannen, zodat ik vanaf het begin aan dingen zoals progressive enhancement en accesibility kan werken en er op verder kan borduren. En niet moet nadenken dat ik dat achteraf wel eventjes doe, wat dan natuurlijk niet meer gaat lukken.
+
+Ook heb ik tijdens de meesterproef veel geleerd over communicatie met de opdrachtgever. In het begin verliep het allemaal erg stroef en merkte we dat er van beide kanten totaal andere behoeftes waren. Gelukkig hebben we dit na een paar weken kunnen oplossen en hebben we een middenweg kunnen vinden. Na een goed gesprek met Koop heb ik ook geleerd wat verwachtingsmanagement is en hoe je dit ook in het vervolg beter kunt aanpakken. Dit is zeker een punt wat ik ga meenemen in het werkveld.
