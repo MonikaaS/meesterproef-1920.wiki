@@ -148,11 +148,33 @@ Wij hebben als team met scss gewerkt(wat ik nog nooit eerder had gedaan). Met sc
 ```
 
 ## 3. Browser tech
+In de eerste week hebben wij use cases en customer journeys opgesteld. Ook hebben wij wireframes opgesteld, met wat nou precies de hoofd functionaliteiten zijn van onze complimenten app. [meer documentatie](https://reinier-van-limpt.gitbook.io/lyvup-complimenten-app/)
 
-| Server side pagina's
+Helaas door de tijdsdruk van onze opdrachtgever en hij al heel snel al pagina's wilde zien, ben ik er niet aan toe gekomen om alles netjes in lagen op te delen. Bij de onboarding heb ik standaard alles op `display:none` staan, dit had ik beter andersom kunnen doen. Nu krijg je niks te zien als je js uit zet. Wel had ik de onboarding netjes serverside gemaakt.
 
-| pleasurable laag, usable laag
 
-| Accesibility
+### accesibility
+Ik heb op input velden focus styles gezet en als je iets niet invult dat het rood word. De focus styles op onze elementen mag ook wat opvallender en niet alleen met kleur. Nu kunnen kleuren blinden niet begrijpen wat er gebeurd. Ik had er ook graag nog ervoor gezorgd dat de screenreader ook feedback terug geeft aan de gebruiker, wanneer er iets niet is ingevuld.  Ook mochten we voor wat meer contrast zorgen, sommige buttons zijn erg licht met een lichte font kleur. 
+
+![accesibility](https://user-images.githubusercontent.com/36171561/86153590-3878f000-bb02-11ea-8f94-a189eb48ea40.gif)
+
+![performance](https://user-images.githubusercontent.com/36195440/86145636-74f31e80-baf7-11ea-87a6-3b1048d52df4.gif)
 
 ## 4. Web Design
+
+### User Tests
+Helaas hebben wij als team zijnde helemaal geen tests kunnen uitvoeren. Graag had ik dit nog wel willen doen, vooral om te kijken of gebruikers wel lekker door de applicatie heen gaan en of ze wel begrijpen wat app in houdt. Ik denk ook zeker dat de opdrachtgevers hier veel aan gehad zouden hebben.
+
+Wel hebben wij steeds geïtereerd op het design na feedback van de opdrachtgever, design reviews en gesprekken met onze coach. Je merkte ook zeker dat na de feedback onze app er steeds beter uit ging zien en een beter flow kreeg.
+
+## 5. Progressive web apps
+
+Voor onze app hebben wij de critical render path geoptimaliseerd door:
+
+- gzip compressie te gebruiken
+- css te minifyen
+- html te minifyen
+- fonts worden gesiplay swapped
+
+## 6. Real time web
+Van dit vak heb ik niks toegepast. Onze opdrachtgever wilde dat wij alleen de focus gingen leggen op de UX en de css van de app. Hij gaf aan dat hij daar veel meer aan had, dan dat wij aan technische functionaliteiten gingen werken.
