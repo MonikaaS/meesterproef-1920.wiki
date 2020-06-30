@@ -1,3 +1,13 @@
+Hierbij kun je mijn reflectie op eigen niveau lezen:
+
+- [1. web app from scratch](#1-web-app-from-scratch)  
+- [2. Css to the rescue](#2-css-to-the-rescue)  
+- [3. Browser tech](#3-browser-tech)  
+- [4. Web Design](#4-web-design)  
+- [5. Progressive web apps](#5-progressive-web-apps)  
+- [6. Real time web](#6-real-time-web)  
+
+
 ## 1. Web app from scratch
 
 ### App structuur en code kwaliteit:
