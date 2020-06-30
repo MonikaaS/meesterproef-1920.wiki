@@ -95,4 +95,7 @@ Die maandag wilde de opdrachtgever weer individuele meetings houden, voor mijn g
 
 Wij als team hadden namelijk in onze planning aangegeven dat woensdag de laatste dag zou zijn dat we aan de app zouden werken. We wilden liever de dag gebruiken om als team door de gehele applicatie te gaan en alle inconsistente dingetjes uit onze app te halen. In de ochtend hadden wij nog een gesprekje met Koop die door onze app gegaan is en ons ook op de inconsistenties gewezen heeft.
 
+Samen met Reinier hebben wij nog het styling documentje aangepast.
+<img src="https://user-images.githubusercontent.com/36195440/86127148-bd064700-badf-11ea-8ff8-94370c2cd041.gif" width="600" />
+
 Op de donderdag hadden wij de presentatie met de opdrachtgever en kregen wij te horen dat ze erg blij zijn met wat we voor hun gemaakt hebben. Het zag er allemaal erg professioneel uit en wij kregen zelfs te horen dat wij over hun verwachting heen zijn gegaan.
