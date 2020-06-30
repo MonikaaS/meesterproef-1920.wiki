@@ -1,5 +1,11 @@
 In de product biografie heb ik bij gehouden wat ik allemaal heb per week heb gedaan tijdens de meesterproef.
 
+- [Week 1](#week-1)
+- [Week 2](#week-2)
+- [Week 3](#week-3)
+- [Week 4](#week-4)
+- [Week 5](#week-5)
+
 ## Week 1
 
 Op maandag 25 mei, zijn we in de ochtend voor het eerst in gesprek gegaan met de opdrachtgever. De opdrachtgever lichtte de opdracht toe en vertelde wat nou precies de bedoeling is. Het weekend hier voor kregen wij al een opdracht omschrijving toe gestuurd, zodat we al een klein beetje een beeld hebben bij de applicatie en opdracht.
