@@ -6,7 +6,7 @@ Op maandag 25 mei, zijn we in de ochtend voor het eerst in gesprek gegaan met de
 
 Als team zijn wij na dit gesprek, meteen aan de slag gegaan met de debriefing en wilde de opdracht gever ook dat wij begonnen met het maken van de customer journeys. Als team zaten wij elke dag in een voice call met zijn allen op discord. 
 
-<img src="https://raw.githubusercontent.com/mordock/meesterproef-1920/master/docs/img/Screenshot_3.png" width="480">
+<img src="https://raw.githubusercontent.com/mordock/meesterproef-1920/master/docs/img/Screenshot_3.png" width="900">
 
 Aan het einde van de dag hadden we nog een meeting met de opdrachtgever, zo dat hij kon zien wat we gedaan hadden.
 
